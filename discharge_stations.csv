@@ -1,0 +1,8 @@
+id,river,location,lon,lat,elev,area_km2,reliable,source,record
+330,Mari (Madi) Khola,Nayagaon,82.798889,28.076667,536,1980,1,coordinates: HydroMetData Station_Coordinate.csv (DHM),2000–2019
+350,West Rapti,Bagasotigaon,82.79885,27.86795,381,3380,1,coordinates: HydroMetData Station_Coordinate.csv (DHM),2000–2023
+360,West Rapti,Jalkundi,82.225,27.9472,218,5086,1,coordinates: HydroMetData Station_Coordinate.csv (DHM),2000–2023
+375,West Rapti,Kusum,82.09388889,28.0075,235,5200,1,coordinates: HydroMetData Station_Coordinate.csv (DHM),2003–2023
+327,Lungri Khola,Khungri,82.71,28.23,695,640,0,West Rapti Basin Status Report Table 3-1 (DHM),
+333,Arun Khola,Devisthan,82.76,28.03,575,230,0,West Rapti Basin Status Report Table 3-1 (DHM),
+339.3,Jhimruk Khola,Cherneta,82.82,28.06,738,653,0,West Rapti Basin Status Report Table 3-1 (DHM),
